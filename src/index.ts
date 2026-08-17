@@ -45,6 +45,7 @@ import { renderCtaBanner, initCtaMarquee } from './sections/cta-banner';
 import { initRadialSlider } from './ui/radial-slider';
 import { initGlobe } from './ui/globe';
 import { renderColumnWipe, playColumnWipeIntro } from './ui/column-wipe';
+import { initMetaPixel } from './ui/meta-pixel';
 
 // Scroll suave para anclas internas (#id) sin tocar CSS global de Elementor.
 function initAnchorScroll(root: HTMLElement): void {
@@ -69,6 +70,8 @@ function resolveLang(raw: string | undefined): Lang {
 }
 
 function boot(): void {
+  initMetaPixel();
+
   const mounts = document.querySelectorAll<HTMLElement>('[data-aa-mount]');
   mounts.forEach((mount) => {
     const theme = resolveTheme(mount.dataset.aaTheme);

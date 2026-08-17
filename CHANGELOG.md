@@ -5,6 +5,11 @@ Versionado: el CI de release etiqueta `vX.Y.Z` por push a `main` (cuando se cone
 
 ## [Unreleased]
 
+### Added
+- Meta Pixel `2061933164650531` (pauta Spark / IG): `PageView` al boot y `Contact` en el
+  primer click de sesión a `#contacto`. El registro vive en un iframe de Lu.ma, así que el
+  pixel no puede ver el submit; Contact marca intención (CTA), no inscripción completada.
+
 ### Changed
 - Radial slider (`#` strip de value prop): UI adaptativa por breakpoint. Bajo 768px la rueda
   se oculta y las mismas FeatureCards se apilan en columna (`.aa-radial-section__stack`);
